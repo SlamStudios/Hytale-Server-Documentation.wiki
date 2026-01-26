@@ -25,7 +25,7 @@ The Hytale Server is a sophisticated Java-based game server developed by Hypixel
 - [Plugin System](Plugin-System)
 - [Event System](Event-System)
 - [Component System (ECS)](Component-System)
-- [Networking & Protocol](Networking)
+- [Networking & Protocol](Networking-&-Protocol)
 - [Entity System](Entity-System)
 - [World & Universe](World-Universe)
 - [Asset Store](Asset-Store)
