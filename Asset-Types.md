@@ -1,4 +1,3 @@
-# Asset Types
 
 This document provides a comprehensive reference of all asset types in the Hytale Server. Assets define game content such as blocks, items, entities, and more.
 
