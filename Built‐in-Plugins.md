@@ -1,4 +1,3 @@
-# Built-in Plugins
 
 The Hytale Server includes numerous built-in plugins that implement core game functionality. This document provides an overview of all built-in plugins.
 
