@@ -1,4 +1,3 @@
-# Asset Store System
 
 The Hytale Server uses a sophisticated asset management system for loading, storing, and hot-reloading game assets. This document covers the asset store architecture.
 
