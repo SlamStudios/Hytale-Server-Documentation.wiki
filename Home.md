@@ -25,20 +25,19 @@ The Hytale Server is a sophisticated Java-based game server developed by Hypixel
 - [Plugin System](Plugin-System)
 - [Event System](Event-System)
 - [Component System (ECS)](Component-System)
-- [Networking & Protocol](Networking-&-Protocol)
+- [Networking & Protocol](Networking)
 - [Entity System](Entity-System)
 - [World & Universe](World-Universe)
 - [Asset Store](Asset-Store)
 - [Command System](Command-System)
 
 ### Built-in Plugins
-- [World Generation](Built-in-WorldGen)
-- [Block Physics](Built-in-BlockPhysics)
-- [Crafting System](Built-in-Crafting)
-- [NPC System](Built-in-NPC)
-- [Combat System](Built-in-Combat)
-- [Weather System](Built-in-Weather)
-- [All Built-in Plugins](Built-in-Plugins)
+- [World Generation](Built‐in-Plugins#worldgenplugin)
+- [Block Physics](Built‐in-Plugins#blockphysicsplugin)
+- [Crafting System](Built‐in-Plugins#craftingplugin)
+- [NPC System](Built‐in-Plugins#npceditorplugin)
+- [Weather System](Built‐in-Plugins#weatherplugin)
+- [All Builtin Plugins](Built-in-Plugins)
 
 ### Development
 - [Creating Plugins](Creating-Plugins)
