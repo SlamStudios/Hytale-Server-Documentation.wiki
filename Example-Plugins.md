@@ -51,17 +51,28 @@ public class BasicPlugin extends JavaPlugin {
     }
 }
 ```
+## Manifest File
 
-### plugin.json
-
+### manifest.json
+ 
 ```json
 {
-    "name": "BasicPlugin",
-    "group": "com.example",
-    "version": "1.0.0",
-    "main": "com.example.basic.BasicPlugin",
-    "description": "A basic example plugin",
-    "authors": ["YourName"]
+  "Group": "com.example",
+  "Name": "BasicPlugin",
+  "Version": "1.0.0",
+  "Description": "A basic example plugin",
+  "Main": "com.example.basic.BasicPlugin",
+  "Authors": [
+    {
+      "Name": "YourName",
+      "Email": "you@example.com",
+      "Url": "https://example.com"
+    }
+  ],
+  "Website": "https://example.com/basicplugin",
+  "ServerVersion": ">=0.0.1",
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false
 }
 ```
 
