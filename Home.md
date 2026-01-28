@@ -50,7 +50,7 @@ The Hytale Server is a sophisticated Java-based game server developed by Hypixel
 | Property | Value |
 |----------|-------|
 | Default Port | 5520 |
-| Protocol | QUIC (primary), TCP (fallback) |
+| Protocol | QUIC (primary), UDP (fallback) |
 | Language | Java |
 | Network Library | Netty |
 | Configuration | JSON |
