@@ -12,7 +12,7 @@ The Hytale Server is a sophisticated Java-based game server developed by Hypixel
 - **Entity Component System (ECS)**: Modern game architecture for entities and systems
 - **Asset Store System**: Dynamic asset loading and hot-reloading capabilities
 - **Procedural World Generation**: Advanced terrain and structure generation
-- **QUIC + UDP Networking**: Modern network protocol support via Netty
+- **QUIC/UDP + TCP (fallback) Networking**: Modern network protocol support via Netty
 
 ## Quick Navigation
 
@@ -50,7 +50,7 @@ The Hytale Server is a sophisticated Java-based game server developed by Hypixel
 | Property | Value |
 |----------|-------|
 | Default Port | 5520 |
-| Protocol | QUIC (primary), UDP (fallback) |
+| Protocol | QUIC/UDP (primary), TCP (fallback) |
 | Language | Java |
 | Network Library | Netty |
 | Configuration | JSON |
