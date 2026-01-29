@@ -1,4 +1,3 @@
-# World & Universe
 
 The Hytale Server organizes game content into a hierarchical structure with Universe at the top containing multiple Worlds. This document covers world management, chunks, and storage.
 
