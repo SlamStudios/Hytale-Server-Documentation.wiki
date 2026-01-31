@@ -1,4 +1,4 @@
-# Command System
+
 
 The Hytale Server includes a comprehensive command system for console and player interaction. This document covers command registration, execution, and creating custom commands.
 
