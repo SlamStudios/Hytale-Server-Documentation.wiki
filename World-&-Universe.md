@@ -1,3 +1,4 @@
+# World & Universe
 
 The Hytale Server organizes game content into a hierarchical structure with Universe at the top containing multiple Worlds. This document covers world management, chunks, and storage.
 
@@ -171,7 +172,7 @@ int chunkZ = (int)chunkIndex;           // ChunkUtil.zOfChunkIndex(chunkIndex)
 
 ## ChunkUtil Helper Methods
 
-The `ChunkUtil` class (`com.hypixel.hytale.math.util.ChunkUtil`) provides utility methods. Use these when readability matters more than raw performance, or when you're unsure about edge cases.
+The `ChunkUtil` class (`com.hypixel.hytale.math.util.ChunkUtil`) provides utility methods for chunk coordinate operations. These methods are simple inline bit operations that the JVM will optimize identically to hand-written code, so use whichever approach fits your code style.
 
 ### Coordinate Methods
 
@@ -618,9 +619,15 @@ The palette automatically promotes/demotes as block variety changes.
 ## Best Practices
 
 1. **Choose the right approach**: Use direct bit operations in tight loops for performance; use ChunkUtil for clarity in higher-level code.
+
 2. **Cache chunk references**: When processing multiple blocks in the same area, store the WorldChunk reference instead of looking it up each time.
+
 3. **Use `isSameChunk()` checks**: Before accessing blocks that might cross chunk boundaries, check if you can avoid the chunk lookup.
+
 4. **Check Y bounds**: Always verify `y >= 0 && y < 320` before block operations to avoid silent failures.
+
 5. **Use section queries**: Call `section.contains(blockId)` before searching to skip sections that don't have your target block.
+
 6. **Prefer index-based iteration**: For bulk operations, iterate flat indices (0-32767) and extract coordinates, rather than triple-nested loops.
+
 7. **Handle chunk borders**: Operations near edges (local coord 0 or 31) may need to access neighbor chunks.
