@@ -47,7 +47,7 @@ public class MyPlugin extends JavaPlugin {
 
 ### 2. Create Plugin Manifest
 
-Create `plugin.json` in your JAR root:
+Create `manifest.json` in your JAR root:
 
 ```json
 {
