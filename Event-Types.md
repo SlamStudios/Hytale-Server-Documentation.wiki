@@ -1,4 +1,3 @@
-# Event Types
 
 This document provides a reference of event types in the Hytale Server. All events listed are verified from the decompiled source code.
 
